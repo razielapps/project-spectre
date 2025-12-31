@@ -1,0 +1,4 @@
+# Add researcher emails (one per line)
+security-team@example.com
+researcher1@example.com
+researcher2@example.com

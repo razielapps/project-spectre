@@ -1,0 +1,6 @@
+# Add targets (IPs or domains) one per line
+# Comments start with #
+example.com
+192.168.1.105
+target-organization.org
+https://webapp.example.com  # URLs are parsed to extract domain

@@ -65,7 +65,7 @@
 ### **5-Minute Setup**
 ```bash
 # 1. Clone or download the project
-git clone https://github.com/yourusername/project-spectre.git
+git clone https://github.com/razielapps/project-spectre.git
 cd project-spectre
 
 # 2. Run installation script
